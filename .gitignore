@@ -1,0 +1,39 @@
+# Build
+build/
+.gradle/
+out/
+bin/
+
+# Docker
+*.jar
+!gradle-wrapper.jar
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.classpath
+.project
+.settings/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Temp
+temp/
+tmp/
+
+# Database
+*.db
+*.sqlite
+
+# Environment variables
+.env
+*.env.local
